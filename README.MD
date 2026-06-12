@@ -11,8 +11,18 @@ ___
 ___
 
 ## Vista previa 👀
-___
+https://tmanzur.github.io/dlm_animaciones_css/
 
+📱 Mobile (base):
+
+![alt text](image.png)
+
+💻 Desktop (min-width: 992px):
+
+![alt text](image-1.png)
+
+📲 Tablet (min-width: 768px):
+![alt text](image-2.png)
 
 ___
 
